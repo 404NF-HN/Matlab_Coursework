@@ -1,0 +1,16 @@
+# MATLAB
+*.asv
+*.mex*
+*.slxc
+*.autosave
+slprj/
+codegen/
+# 数据文件（如确需提交请注释掉下一行）
+*.mat
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

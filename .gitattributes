@@ -1,0 +1,11 @@
+# 统一换行符，避免 Windows 上的 CRLF 噪音
+* text=auto
+
+# MATLAB 源码保持 LF
+*.m text eol=lf
+
+# 二进制资源
+*.png binary
+*.jpg binary
+*.fig binary
+*.mat binary
